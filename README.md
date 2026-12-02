@@ -13,6 +13,8 @@ Every file here is a complete, standalone study aid: print it, pin it, and work 
 | CompTIA Network+ | [Network+ Quick Reference](network-plus/network-plus-quick-reference.md) | Ports & protocols table, the OSI model at a glance, and a subnetting quick table |
 | Cisco CCNA | [CCNA Study Outline](ccna/ccna-study-outline.md) | A topic outline for the whole exam, with an essential IOS commands quick list |
 | AWS Cloud Practitioner (CLF-C02) | [AWS Cloud Practitioner Service Map](aws-cloud-practitioner/aws-cloud-practitioner-service-map.md) | The exam domains as a checklist, plus the AWS service map organised by category |
+| CISSP | [CISSP Domain Checklist](cissp/cissp-domain-checklist.md) | The eight exam domains as study checklists, with the core concepts and acronyms to master in each |
+| AWS Solutions Architect – Associate (SAA-C03) | [AWS SAA Design Checklist](aws-solutions-architect-associate/aws-saa-design-checklist.md) | The four design domains as checklists, plus a Well-Architected quick pass for scenario questions |
 
 ## How to use these files
 
